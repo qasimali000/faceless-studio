@@ -1,0 +1,13 @@
+.venv/
+data/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+node_modules/
+vendor/
+brand/
+.claude/
+.mcp.json

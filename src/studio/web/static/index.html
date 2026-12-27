@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Faceless Studio</title>
+<link rel="icon" href="/static/icon.svg">
+<link rel="manifest" href="/static/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/static/icon-512.png">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<nav id="nav" aria-label="Main">
+  <a class="brand" href="#/">Faceless <mark>Studio</mark></a>
+  <a href="#/" data-view="">Today</a>
+  <a href="#/ideas" data-view="ideas">Ideas</a>
+  <a href="#/review" data-view="review">Approve</a>
+  <a href="#/videos" data-view="videos">Videos</a>
+  <a href="#/footage" data-view="footage">Footage</a>
+  <a href="#/calendar" data-view="calendar">Calendar</a>
+  <a href="#/channels" data-view="channels">Channels</a>
+  <a href="#/accounts" data-view="accounts">Accounts &amp; system</a>
+</nav>
+<main id="main" tabindex="-1"></main>
+<div id="toasts" role="status" aria-live="polite"></div>
+<dialog id="dialog"></dialog>
+<script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

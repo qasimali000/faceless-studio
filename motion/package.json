@@ -1,0 +1,16 @@
+{
+  "name": "studio-motion",
+  "private": true,
+  "description": "Animated scenes for vertical videos, rendered with Remotion",
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@react-three/rapier": "2.2.0",
+    "@remotion/bundler": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "@remotion/three": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551",
+    "three": "0.172.0"
+  }
+}
